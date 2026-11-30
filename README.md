@@ -1,6 +1,6 @@
 # Second Realm Fonts
 
-A collection of original hand-drawn typefaces by Eric P. Rhodes (Second Realm), available as free web and desktop fonts.
+A collection of original hand-drawn typefaces by Eric Rhodes (Second Realm), available as free web and desktop fonts.
 
 These typefaces are an extension of my artistic practice and an ongoing exploration of lettering, visual identity, and creative expression.
 
@@ -28,7 +28,7 @@ You may also modify and redistribute the fonts in accordance with the accompanyi
 
 ## Copyright & Licensing
 
-Copyright © 2026 Eric P. Rhodes (Second Realm).
+Copyright © 2026 Eric Rhodes (Second Realm).
 
 The font software in this repository is licensed under the [SIL Open Font License 1.1](OFL.txt), with Reserved Font Names "BlockText" and "AlphaRealm Handrawn".
 
@@ -40,6 +40,6 @@ For more on my philosophy of copyright, appropriation, and creative freedom, vis
 
 ## About
 
-Second Realm is the artistic pseudonym of Eric P. Rhodes, an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
+Second Realm is the artistic pseudonym of Eric Rhodes, an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
 
 [secondrealm.net](https://secondrealm.net)
