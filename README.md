@@ -4,31 +4,33 @@ A collection of original hand-drawn typefaces by Eric P. Rhodes (Second Realm), 
 
 These typefaces are an extension of my artistic practice and an ongoing exploration of lettering, visual identity, and creative expression.
 
+I drew the original alphabets by hand, then experimented with using AI to turn those drawings into working fonts. BlockText and AlphaRealm Handrawn came out of that experiment. [More about how I use AI](https://secondrealm.net/ai).
+
 ## Typefaces
 
 ### BlockText
 
 A bold, geometric, hand-drawn typeface characterized by its blocky letterforms and structural simplicity.
 
-![BlockText Specimen](font/blocktext/specimen.png)
+[BlockText Specimen](https://github.com/secondrealm/fonts/blob/main/font/blocktext/specimen.png) ([image](https://github.com/secondrealm/fonts/raw/main/font/blocktext/specimen.png))
 
 - Version: 1.0
 - Desktop: TTF, OTF
 - Web: WOFF2
 
-[Explore BlockText](font/blocktext/)
+[Explore BlockText](https://github.com/secondrealm/fonts/blob/main/font/blocktext)
 
 ### AlphaRealm Handrawn
 
 An expressive, irregular, hand-drawn typeface that embraces the imperfections and spontaneity of human mark-making.
 
-![AlphaRealm Handrawn Specimen](font/alpharealm-handrawn/specimen.png)
+[AlphaRealm Handrawn Specimen](https://github.com/secondrealm/fonts/blob/main/font/alpharealm-handrawn/specimen.png) ([image](https://github.com/secondrealm/fonts/raw/main/font/alpharealm-handrawn/specimen.png))
 
 - Version: 1.0
 - Desktop: TTF
 - Web: WOFF, WOFF2
 
-[Explore AlphaRealm Handrawn](font/alpharealm-handrawn/)
+[Explore AlphaRealm Handrawn](https://github.com/secondrealm/fonts/blob/main/font/alpharealm-handrawn)
 
 ## Download
 
@@ -65,14 +67,14 @@ Each typeface directory contains the finished font files, a CSS stylesheet, a vi
 
 ## Font Formats
 
-| Format | Description |
-|---|---|
-| TTF | TrueType desktop font |
-| OTF | OpenType desktop font |
-| WOFF | Web Open Font Format |
-| WOFF2 | Optimized Web Open Font Format |
-| CSS | Web font integration stylesheet |
-| PNG | Visual typeface specimen |
+| **Format** | **Description**                 |
+| ---------- | ------------------------------- |
+| TTF        | TrueType desktop font           |
+| OTF        | OpenType desktop font           |
+| WOFF       | Web Open Font Format            |
+| WOFF2      | Optimized Web Open Font Format  |
+| CSS        | Web font integration stylesheet |
+| PNG        | Visual typeface specimen        |
 
 ## Installation
 
@@ -98,7 +100,7 @@ The font software may not be sold by itself, and modified versions may not use t
 
 Copyright © 2026 Eric P. Rhodes (Second Realm).
 
-The font software in this repository is licensed under the [SIL Open Font License 1.1](OFL.txt), with Reserved Font Names "BlockText" and "AlphaRealm Handrawn".
+The font software in this repository is licensed under the [SIL Open Font License 1.1](https://github.com/secondrealm/fonts/blob/main/OFL.txt), with Reserved Font Names "BlockText" and "AlphaRealm Handrawn".
 
 The license applies to the distributed font software. Original drawings and editable working files are not included in this release.
 
@@ -110,4 +112,4 @@ For more on my philosophy of copyright, appropriation, and creative freedom, vis
 
 Second Realm is the artistic pseudonym of Eric P. Rhodes, an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
 
-[secondrealm.net](https://secondrealm.net)
+[secondrealm.net](https://secondrealm.net/)
