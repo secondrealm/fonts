@@ -10,25 +10,25 @@ These typefaces are an extension of my artistic practice and an ongoing explorat
 
 A bold, geometric, hand-drawn typeface characterized by its blocky letterforms and structural simplicity.
 
-![BlockText Specimen](blocktext/specimen.png)
+![BlockText Specimen](font/blocktext/specimen.png)
 
 - Version: 1.0
 - Desktop: TTF, OTF
 - Web: WOFF2
 
-[Explore BlockText](blocktext/)
+[Explore BlockText](font/blocktext/)
 
 ### AlphaRealm Handrawn
 
 An expressive, irregular, hand-drawn typeface that embraces the imperfections and spontaneity of human mark-making.
 
-![AlphaRealm Handrawn Specimen](alpharealm-handrawn/specimen.png)
+![AlphaRealm Handrawn Specimen](font/alpharealm-handrawn/specimen.png)
 
 - Version: 1.0
 - Desktop: TTF
 - Web: WOFF, WOFF2
 
-[Explore AlphaRealm Handrawn](alpharealm-handrawn/)
+[Explore AlphaRealm Handrawn](font/alpharealm-handrawn/)
 
 ## Download
 
@@ -40,29 +40,28 @@ Visit [secondrealm.net/fonts](https://secondrealm.net/fonts) for specimens, prev
 
 ```text
 fonts/
-├── alpharealm-handrawn/
-│   ├── AlphaRealm-Handrawn-Regular.ttf
-│   ├── AlphaRealm-Handrawn-Regular.woff
-│   ├── AlphaRealm-Handrawn-Regular.woff2
-│   ├── font.css
-│   ├── specimen.png
-│   ├── README.md
-│   └── OFL.txt
-├── blocktext/
-│   ├── Blocktext-Regular.otf
-│   ├── Blocktext-Regular.ttf
-│   ├── Blocktext-Regular.woff2
-│   ├── font.css
-│   ├── specimen.png
-│   ├── README.md
-│   └── OFL.txt
+├── font/
+│   ├── alpharealm-handrawn/
+│   │   ├── AlphaRealm-Handrawn-Regular.ttf
+│   │   ├── AlphaRealm-Handrawn-Regular.woff
+│   │   ├── AlphaRealm-Handrawn-Regular.woff2
+│   │   ├── font.css
+│   │   ├── specimen.png
+│   │   ├── README.md
+│   │   └── OFL.txt
+│   └── blocktext/
+│       ├── Blocktext-Regular.otf
+│       ├── Blocktext-Regular.ttf
+│       ├── Blocktext-Regular.woff2
+│       ├── font.css
+│       ├── specimen.png
+│       ├── README.md
+│       └── OFL.txt
 ├── OFL.txt
 └── README.md
 ```
 
-Each typeface directory contains the finished font files,
-a CSS stylesheet, a visual specimen, documentation,
-and a copy of the SIL Open Font License 1.1.
+Each typeface directory contains the finished font files, a CSS stylesheet, a visual specimen, documentation, and a copy of the SIL Open Font License 1.1.
 
 ## Font Formats
 
