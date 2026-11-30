@@ -12,7 +12,7 @@ I drew the original alphabets by hand, then experimented with using AI to turn t
 
 A bold, geometric, hand-drawn typeface characterized by its blocky letterforms and structural simplicity.
 
-[BlockText Specimen](https://github.com/secondrealm/fonts/blob/main/font/blocktext/specimen.png) ([image](https://github.com/secondrealm/fonts/raw/main/font/blocktext/specimen.png))
+![BlockText typeface specimen](font/blocktext/specimen.png)
 
 - Version: 1.0
 - Desktop: TTF, OTF
@@ -24,7 +24,7 @@ A bold, geometric, hand-drawn typeface characterized by its blocky letterforms a
 
 An expressive, irregular, hand-drawn typeface that embraces the imperfections and spontaneity of human mark-making.
 
-[AlphaRealm Handrawn Specimen](https://github.com/secondrealm/fonts/blob/main/font/alpharealm-handrawn/specimen.png) ([image](https://github.com/secondrealm/fonts/raw/main/font/alpharealm-handrawn/specimen.png))
+![AlphaRealm Handrawn typeface specimen](font/alpharealm-handrawn/specimen.png)
 
 - Version: 1.0
 - Desktop: TTF
