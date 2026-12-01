@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference this typeface collection in your work, please cite it using the following metadata."
+title: "Second Realm Fonts"
+authors:
+  - family-names: Rhodes
+    given-names: Eric
+    alias: Second Realm
+version: "1.0.0"
+date-released: 2026-11-30
+license: OFL-1.1
+repository-code: "https://github.com/secondrealm/fonts"
+url: "https://secondrealm.net/fonts"
+abstract: "A collection of original hand-drawn typefaces by Eric Rhodes (Second Realm), available as free web and desktop fonts. An artistic exploration of lettering, visual identity, and AI-assisted font development."
+keywords:
+  - typography
+  - typeface
+  - type design
+  - hand-drawn lettering
+  - display fonts
+  - digital art
+  - creative technology
+  - artificial intelligence
