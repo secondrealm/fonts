@@ -1,4 +1,4 @@
-Copyright (c) 2026, Eric P. Rhodes (Second Realm) (https://secondrealm.net/fonts),
+Copyright (c) 2026, Eric Rhodes (Second Realm) (https://secondrealm.net/fonts),
 with Reserved Font Names "BlockText" and "AlphaRealm Handrawn".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

@@ -52,9 +52,9 @@ fonts/
 │   │   ├── README.md
 │   │   └── OFL.txt
 │   └── blocktext/
-│       ├── Blocktext-Regular.otf
-│       ├── Blocktext-Regular.ttf
-│       ├── Blocktext-Regular.woff2
+│       ├── BlockText-Regular.otf
+│       ├── BlockText-Regular.ttf
+│       ├── BlockText-Regular.woff2
 │       ├── font.css
 │       ├── specimen.png
 │       ├── README.md
@@ -110,6 +110,6 @@ For more on my philosophy of copyright, appropriation, and creative freedom, vis
 
 ## About
 
-Second Realm is the artistic pseudonym of Eric Rhodes, an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
+Second Realm is the artistic pseudonym of Eric Rhodes (Second Realm), an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
 
 [secondrealm.net](https://secondrealm.net/)
