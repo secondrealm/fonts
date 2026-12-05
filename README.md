@@ -160,4 +160,4 @@ For more on my philosophy of copyright, appropriation, and creative freedom, vis
 
 Second Realm is the artistic pseudonym of Eric Rhodes (Second Realm), an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
 
-[secondrealm.net](https://secondrealm.net/)
+[secondrealm.art](https://secondrealm.art/)
