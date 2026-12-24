@@ -3,11 +3,11 @@
 [![Release](https://img.shields.io/github/v/release/secondrealm/fonts)](https://github.com/secondrealm/fonts/releases/latest)
 [![License](https://img.shields.io/badge/license-OFL_1.1-green)](OFL.txt)
 
-A collection of original hand-drawn typefaces by Eric Rhodes (Second Realm), available as free web and desktop fonts.
+A collection of display typefaces by Eric Rhodes (Second Realm), available as free web and desktop fonts.
 
 These typefaces are an extension of my artistic practice and an ongoing exploration of lettering, visual identity, and creative expression.
 
-I drew the original alphabets by hand, then experimented with using AI to turn those drawings into working fonts. BlockText and AlphaRealm Handrawn came out of that experiment. [More about how I use AI](https://secondrealm.net/ai).
+I drew the original BlockText and AlphaRealm alphabets by hand, then experimented with using AI to turn those drawings into working fonts. BlockText and AlphaRealm Handrawn came out of that experiment. [More about how I use AI](https://secondrealm.net/ai).
 
 **[Try the fonts — Interactive type tester](https://secondrealm.net/fonts)**
 
@@ -37,21 +37,30 @@ An expressive, irregular, hand-drawn typeface that embraces the imperfections an
 
 [Explore AlphaRealm Handrawn](font/alpharealm-handrawn/) · [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/AlphaRealm-Handrawn-v1.0.0.zip)
 
+### Help Menu Ink Black
+
+A heavy serif designed for The Help Menu masthead. Short descenders leave room for a tagline, and the full alphabet carries the same chunky shapes into headlines.
+
+![Help Menu Ink Black specimen](font/help-menu-ink/specimen.png)
+
+[Explore Help Menu Ink](font/help-menu-ink/) · [Download TTF](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/HelpMenuInk-Black.ttf) · [Download offline tester](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/Try-it.html)
+
 ## Downloads
 
-Both typefaces are available as free web and desktop fonts.
+Help Menu Ink is available directly from the repository. The v1.0.0 ZIP files contain the original two typefaces.
 
 | Typeface | Desktop | Web | Download |
 | --- | --- | --- | --- |
 | BlockText | TTF, OTF | WOFF2 | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/BlockText-v1.0.0.zip) |
 | AlphaRealm Handrawn | TTF | WOFF, WOFF2 | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/AlphaRealm-Handrawn-v1.0.0.zip) |
-| Complete collection | All formats | All formats | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/Second-Realm-Fonts-v1.0.0.zip) |
+| Help Menu Ink Black | TTF | WOFF, WOFF2 | [Font files](font/help-menu-ink/) |
+| v1.0.0 collection | All formats | All formats | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/Second-Realm-Fonts-v1.0.0.zip) |
 
 Each package includes the font files, CSS stylesheets, visual specimens, documentation, and the SIL Open Font License 1.1.
 
 [Latest release](https://github.com/secondrealm/fonts/releases/latest) · [Release history](https://github.com/secondrealm/fonts/releases) · [SHA-256 checksums](https://github.com/secondrealm/fonts/releases/download/v1.0.0/SHA256SUMS.txt)
 
-Visit [secondrealm.net/fonts](https://secondrealm.net/fonts) to preview and experiment with both typefaces using the interactive type tester.
+Visit [secondrealm.net/fonts](https://secondrealm.net/fonts) to preview and experiment with BlockText and AlphaRealm Handrawn using the interactive type tester.
 
 ## Repository Structure
 
@@ -66,12 +75,21 @@ fonts/
 │   │   ├── specimen.png
 │   │   ├── README.md
 │   │   └── OFL.txt
-│   └── blocktext/
-│       ├── BlockText-Regular.otf
-│       ├── BlockText-Regular.ttf
-│       ├── BlockText-Regular.woff2
+│   ├── blocktext/
+│   │   ├── BlockText-Regular.otf
+│   │   ├── BlockText-Regular.ttf
+│   │   ├── BlockText-Regular.woff2
+│   │   ├── font.css
+│   │   ├── specimen.png
+│   │   ├── README.md
+│   │   └── OFL.txt
+│   └── help-menu-ink/
+│       ├── HelpMenuInk-Black.ttf
+│       ├── HelpMenuInk-Black.woff
+│       ├── HelpMenuInk-Black.woff2
 │       ├── font.css
 │       ├── specimen.png
+│       ├── Try-it.html
 │       ├── README.md
 │       └── OFL.txt
 ├── CHANGELOG.md
@@ -121,20 +139,23 @@ Apply the typeface using the corresponding CSS font-family declaration.
 }
 ```
 
-WOFF2 is the recommended format for modern web browsers. When using both typefaces, keep their respective stylesheets and font files in separate directories and reference both stylesheets.
+WOFF2 is the recommended format for modern web browsers. Keep each family in its own directory and link the stylesheet for each one you use.
 
 ## Character Coverage & Compatibility
 
-Both typefaces are artistic display fonts derived from original hand-drawn alphabets. Lowercase characters map to uppercase letterforms.
+BlockText and AlphaRealm Handrawn are artistic display fonts derived from original hand-drawn alphabets. Lowercase characters map to uppercase letterforms.
 
-The fonts include numbers, common punctuation, and selected symbols. Accented characters are not currently supported, and kerning has not been manually tuned.
+These two fonts include numbers, common punctuation, and selected symbols. Accented characters are not currently supported, and kerning has not been manually tuned.
 
-The font binaries have undergone technical validation using FontTools, FontBakery, OpenType Sanitizer, and FreeType. Some compatibility limitations remain, including potential font fallback in certain Windows applications.
+The BlockText and AlphaRealm Handrawn binaries have undergone technical validation using FontTools, FontBakery, OpenType Sanitizer, and FreeType. Some compatibility limitations remain, including potential font fallback in certain Windows applications.
+
+Help Menu Ink Black includes 381 characters, with distinct lowercase letters, accented Latin letters and custom kerning. All three formats passed OpenType Sanitizer.
 
 See the individual typeface documentation for detailed character coverage, design limitations, and compatibility notes.
 
 - [BlockText documentation](font/blocktext/README.md)
 - [AlphaRealm Handrawn documentation](font/alpharealm-handrawn/README.md)
+- [Help Menu Ink documentation](font/help-menu-ink/README.md)
 
 ## Usage
 

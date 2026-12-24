@@ -4,6 +4,12 @@ All notable changes to Second Realm Fonts will be documented in this file.
 
 This collection follows semantic versioning for distribution releases.
 
+## [Unreleased]
+
+### Added
+
+- Help Menu Ink Black 0.200, a 381-character display serif with TTF, WOFF, WOFF2, a web stylesheet, specimen and offline type tester.
+
 ## [1.0.0] — 2026-11-30
 
 The inaugural public release of Second Realm Fonts.
