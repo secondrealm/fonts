@@ -11,6 +11,8 @@ I drew the original BlockText and AlphaRealm alphabets by hand, then experimente
 
 **[Try the fonts — Interactive type tester](https://secondrealm.net/fonts)**
 
+[Use on a website](#use-on-a-website) · [Use with an agent](#use-with-an-agent)
+
 ## Typefaces
 
 ### BlockText
@@ -92,6 +94,7 @@ fonts/
 │       ├── Try-it.html
 │       ├── README.md
 │       └── OFL.txt
+├── AGENTS.md
 ├── CHANGELOG.md
 ├── CITATION.cff
 ├── OFL.txt
@@ -111,6 +114,20 @@ Each typeface directory contains the finished font files, a CSS stylesheet, a vi
 | CSS | Web font integration stylesheet |
 | PNG | Visual typeface specimen |
 
+## Use with an agent
+
+Copy this prompt into your coding agent. Change the typeface and placement to suit your site.
+
+```text
+Add Help Menu Ink Black from https://github.com/secondrealm/fonts to my website’s masthead. Follow https://github.com/secondrealm/fonts/blob/main/AGENTS.md.
+
+Self-host the font using the supplied stylesheet and web files. Include the family’s OFL.txt. Keep the rest of the site’s typography unchanged.
+
+Preview the page on desktop and mobile. Confirm the font loads, check the fallback, and show me the changes before publishing.
+```
+
+[Read the agent guide](AGENTS.md)
+
 ## Installation
 
 ### Desktop
@@ -119,27 +136,38 @@ Download the TTF or OTF file and install it using Font Book on macOS or your ope
 
 For BlockText, install either the TTF or OTF version, not both.
 
-### Web
+### Use on a website
 
-Download the web font files and the accompanying `font.css` stylesheet. Place them in the same directory within your website project and reference the stylesheet in your HTML.
+Each font comes with a stylesheet for self-hosting. Choose a family and copy its web files, `font.css` and `OFL.txt` into the same folder on your site.
+
+| Typeface and files | CSS family | Weight | Web files to copy |
+| --- | --- | --- | --- |
+| [BlockText](font/blocktext/) | `BlockText` | 400 | WOFF2 |
+| [AlphaRealm Handrawn](font/alpharealm-handrawn/) | `AlphaRealm Handrawn` | 400 | WOFF2 and WOFF |
+| [Help Menu Ink Black](font/help-menu-ink/) | `Help Menu Ink` | 900 | WOFF2 and WOFF |
+
+#### Example with Help Menu Ink Black
+
+1. Download the [repository ZIP](https://github.com/secondrealm/fonts/archive/refs/heads/main.zip) and unzip it. Open `font/help-menu-ink/`.
+2. Copy `font.css`, `HelpMenuInk-Black.woff2`, `HelpMenuInk-Black.woff` and `OFL.txt` into `fonts/help-menu-ink/` in your site’s public folder.
+3. Add this link inside the page’s `<head>`. Adjust the URL if your site runs under a subpath.
 
 ```html
-<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="/fonts/help-menu-ink/font.css">
 ```
 
-Apply the typeface using the corresponding CSS font-family declaration.
+4. Add the following rule to your site’s CSS and apply `class="masthead"` to a heading.
 
 ```css
-.blocktext {
-  font-family: "BlockText", sans-serif;
-}
-
-.alpharealm {
-  font-family: "AlphaRealm Handrawn", sans-serif;
+.masthead {
+  font-family: "Help Menu Ink", Georgia, serif;
+  font-weight: 900;
 }
 ```
 
-WOFF2 is the recommended format for modern web browsers. Keep each family in its own directory and link the stylesheet for each one you use.
+5. Preview your page, then deploy the stylesheet, font files and license with your site. Check the live page in your browser’s Network panel. The stylesheet and WOFF2 file should load successfully. The browser only needs the WOFF fallback if it cannot use WOFF2.
+
+For BlockText or AlphaRealm Handrawn, use the corresponding folder, family name and weight from the table. Keep each family in its own folder so its stylesheet can find the font files.
 
 ## Character Coverage & Compatibility
 
