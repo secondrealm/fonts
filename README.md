@@ -7,9 +7,9 @@ A collection of display typefaces by Eric Rhodes (Second Realm), available as fr
 
 These typefaces are an extension of my artistic practice and an ongoing exploration of lettering, visual identity, and creative expression.
 
-I drew the original BlockText and AlphaRealm alphabets by hand, then experimented with using AI to turn those drawings into working fonts. BlockText and AlphaRealm Handrawn came out of that experiment. [More about how I use AI](https://secondrealm.net/ai).
+I drew the original BlockText and AlphaRealm alphabets by hand, then experimented with using AI to turn those drawings into working fonts. BlockText and AlphaRealm Handrawn came out of that experiment. [More about how I use AI](https://www.secondrealm.com/ai).
 
-**[Try the fonts — Interactive type tester](https://secondrealm.net/fonts)**
+**[Try the fonts — Interactive type tester](https://www.secondrealm.com/fonts)**
 
 [Use on a website](#use-on-a-website) · [Use with an agent](#use-with-an-agent)
 
@@ -25,7 +25,7 @@ A bold, geometric, hand-drawn typeface characterized by its blocky letterforms a
 - Desktop: TTF, OTF
 - Web: WOFF2
 
-[Explore BlockText](font/blocktext/) · [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/BlockText-v1.0.0.zip)
+[Try BlockText](https://www.secondrealm.com/fonts/blocktext) · [Font files](font/blocktext/) · [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/BlockText-v1.0.0.zip)
 
 ### AlphaRealm Handrawn
 
@@ -37,7 +37,7 @@ An expressive, irregular, hand-drawn typeface that embraces the imperfections an
 - Desktop: TTF
 - Web: WOFF, WOFF2
 
-[Explore AlphaRealm Handrawn](font/alpharealm-handrawn/) · [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/AlphaRealm-Handrawn-v1.0.0.zip)
+[Try AlphaRealm Handrawn](https://www.secondrealm.com/fonts/alpharealm-handrawn) · [Font files](font/alpharealm-handrawn/) · [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/AlphaRealm-Handrawn-v1.0.0.zip)
 
 ### Help Menu Ink Black
 
@@ -45,7 +45,7 @@ A heavy serif designed for The Help Menu masthead. Short descenders leave room f
 
 ![Help Menu Ink Black specimen](font/help-menu-ink/specimen.png)
 
-[Explore Help Menu Ink](font/help-menu-ink/) · [Download TTF](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/HelpMenuInk-Black.ttf) · [Download offline tester](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/Try-it.html)
+[Try Help Menu Ink Black](https://www.secondrealm.com/fonts/help-menu-ink) · [Font files](font/help-menu-ink/) · [Download TTF](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/HelpMenuInk-Black.ttf) · [Download offline tester](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/Try-it.html)
 
 ## Downloads
 
@@ -62,7 +62,7 @@ Each package includes the font files, CSS stylesheets, visual specimens, documen
 
 [Latest release](https://github.com/secondrealm/fonts/releases/latest) · [Release history](https://github.com/secondrealm/fonts/releases) · [SHA-256 checksums](https://github.com/secondrealm/fonts/releases/download/v1.0.0/SHA256SUMS.txt)
 
-Visit [secondrealm.net/fonts](https://secondrealm.net/fonts) to preview and experiment with BlockText and AlphaRealm Handrawn using the interactive type tester.
+[Compare all three typefaces](https://www.secondrealm.com/fonts) · [Download all three as a ZIP](https://www.secondrealm.com/fonts/second-realm-fonts.zip)
 
 ## Repository Structure
 
@@ -201,7 +201,7 @@ The font software in this repository is licensed under the [SIL Open Font Licens
 
 The license applies to the distributed font software. Original drawings and editable working files are not included in this release.
 
-For more on my philosophy of copyright, appropriation, and creative freedom, visit [Copyright (or something like it)](https://secondrealm.net/copyright).
+For more on my philosophy of copyright, appropriation, and creative freedom, visit [Copyright (or something like it)](https://www.secondrealm.com/copyright).
 
 **Some rights reserved. Mostly out of habit.**
 
@@ -209,4 +209,4 @@ For more on my philosophy of copyright, appropriation, and creative freedom, vis
 
 Second Realm is the artistic pseudonym of Eric Rhodes (Second Realm), an artist, researcher, and designer exploring network art, emerging technology, and digital culture.
 
-[secondrealm.art](https://secondrealm.art/)
+[Second Realm Fonts](https://www.secondrealm.com/fonts) · [Art portfolio](https://secondrealm.art/)

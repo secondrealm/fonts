@@ -1,5 +1,7 @@
 # Help Menu Ink Black
 
+[Try Help Menu Ink Black](https://www.secondrealm.com/fonts/help-menu-ink) · [All fonts](https://www.secondrealm.com/fonts)
+
 A heavy display serif drawn from the masthead of [The Help Menu](https://thehelpmenu.com). Its short **p** lets an italic tagline sit close to the title. The nine distinct letters in the original wordmark guided the rest of the alphabet.
 
 ![Help Menu Ink Black specimen](specimen.png)

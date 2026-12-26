@@ -1,5 +1,7 @@
 # AlphaRealm Handrawn — Regular v1.0
 
+[Try AlphaRealm Handrawn](https://www.secondrealm.com/fonts/alpharealm-handrawn) · [All fonts](https://www.secondrealm.com/fonts)
+
 Expressive hand-drawn display lettering with deliberately uneven strokes. Lowercase maps to the original uppercase glyphs; there are no accented letters. Kerning has not been manually tuned.
 
 Coverage includes printable ASCII except less-than, greater-than, and grave accent, plus nonbreaking space, guillemets, and en/em dashes.
@@ -26,4 +28,4 @@ Web: keep `font.css` beside the web font files and link it in your HTML.
 
 Copyright © 2026 Eric Rhodes (Second Realm). Licensed under the [SIL Open Font License 1.1](OFL.txt), with Reserved Font Names BlockText and AlphaRealm Handrawn. The license covers the distributed font software, not the original drawings or working files.
 
-[More fonts](https://secondrealm.net/fonts) · [Copyright philosophy](https://secondrealm.net/copyright)
+[Copyright philosophy](https://www.secondrealm.com/copyright)
