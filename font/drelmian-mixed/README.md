@@ -1,4 +1,4 @@
-# D'Relmian Mixed · Regular · 1.105
+# D'Relmian Mixed · Regular · 1.106
 
 A script typeface drawn from Eric Rhodes’s handwriting. Some letters share a stroke. Others sit close together with a small gap where the pen lifts. The shape of a letter can change with its neighbors.
 
