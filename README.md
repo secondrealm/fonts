@@ -47,22 +47,31 @@ A heavy serif designed for The Help Menu masthead. Short descenders leave room f
 
 [Try Help Menu Ink Black](https://www.secondrealm.com/fonts/help-menu-ink) · [Font files](font/help-menu-ink/) · [Download TTF](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/HelpMenuInk-Black.ttf) · [Download offline tester](https://raw.githubusercontent.com/secondrealm/fonts/main/font/help-menu-ink/Try-it.html)
 
+### D'Relmian Mixed
+
+A handwriting family with natural pen lifts, connected lowercase letters and individual letterforms. The shapes adapt to their neighbors as you type.
+
+![D'Relmian Mixed specimen](font/drelmian-mixed/specimen.png)
+
+[Explore D'Relmian Mixed](font/drelmian-mixed/) · [Download TTF](https://raw.githubusercontent.com/secondrealm/fonts/main/font/drelmian-mixed/DRelmian-Mixed-Regular.ttf) · [Download offline tester](https://raw.githubusercontent.com/secondrealm/fonts/main/font/drelmian-mixed/Try-it.html)
+
 ## Downloads
 
-Help Menu Ink is available directly from the repository. The v1.0.0 ZIP files contain the original two typefaces.
+Help Menu Ink and D'Relmian Mixed are available directly from the repository. The v1.0.0 ZIP files contain the original two typefaces.
 
 | Typeface | Desktop | Web | Download |
 | --- | --- | --- | --- |
 | BlockText | TTF, OTF | WOFF2 | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/BlockText-v1.0.0.zip) |
 | AlphaRealm Handrawn | TTF | WOFF, WOFF2 | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/AlphaRealm-Handrawn-v1.0.0.zip) |
 | Help Menu Ink Black | TTF | WOFF, WOFF2 | [Font files](font/help-menu-ink/) |
+| D'Relmian Mixed | TTF, OTF | WOFF, WOFF2 | [Font files](font/drelmian-mixed/) |
 | v1.0.0 collection | All formats | All formats | [Download ZIP](https://github.com/secondrealm/fonts/releases/download/v1.0.0/Second-Realm-Fonts-v1.0.0.zip) |
 
 Each package includes the font files, CSS stylesheets, visual specimens, documentation, and the SIL Open Font License 1.1.
 
 [Latest release](https://github.com/secondrealm/fonts/releases/latest) · [Release history](https://github.com/secondrealm/fonts/releases) · [SHA-256 checksums](https://github.com/secondrealm/fonts/releases/download/v1.0.0/SHA256SUMS.txt)
 
-[Compare all three typefaces](https://www.secondrealm.com/fonts) · [Download all three as a ZIP](https://www.secondrealm.com/fonts/second-realm-fonts.zip)
+[Preview BlockText, AlphaRealm Handrawn and Help Menu Ink](https://www.secondrealm.com/fonts) · [Download those three as a ZIP](https://www.secondrealm.com/fonts/second-realm-fonts.zip)
 
 ## Repository Structure
 
@@ -85,6 +94,16 @@ fonts/
 │   │   ├── specimen.png
 │   │   ├── README.md
 │   │   └── OFL.txt
+│   ├── drelmian-mixed/
+│   │   ├── DRelmian-Mixed-Regular.otf
+│   │   ├── DRelmian-Mixed-Regular.ttf
+│   │   ├── DRelmian-Mixed-Regular.woff
+│   │   ├── DRelmian-Mixed-Regular.woff2
+│   │   ├── OFL.txt
+│   │   ├── README.md
+│   │   ├── Try-it.html
+│   │   ├── font.css
+│   │   └── specimen.png
 │   └── help-menu-ink/
 │       ├── HelpMenuInk-Black.ttf
 │       ├── HelpMenuInk-Black.woff
@@ -134,7 +153,7 @@ Preview the page on desktop and mobile. Confirm the font loads, check the fallba
 
 Download the TTF or OTF file and install it using Font Book on macOS or your operating system's font manager.
 
-For BlockText, install either the TTF or OTF version, not both.
+For BlockText and D'Relmian Mixed, install one desktop format per family.
 
 ### Use on a website
 
@@ -145,6 +164,7 @@ Each font comes with a stylesheet for self-hosting. Choose a family and copy its
 | [BlockText](font/blocktext/) | `BlockText` | 400 | WOFF2 |
 | [AlphaRealm Handrawn](font/alpharealm-handrawn/) | `AlphaRealm Handrawn` | 400 | WOFF2 and WOFF |
 | [Help Menu Ink Black](font/help-menu-ink/) | `Help Menu Ink` | 900 | WOFF2 and WOFF |
+| [D'Relmian Mixed](font/drelmian-mixed/) | `D'Relmian Mixed` | 400 | WOFF2 and WOFF |
 
 #### Example with Help Menu Ink Black
 
@@ -167,7 +187,7 @@ Each font comes with a stylesheet for self-hosting. Choose a family and copy its
 
 5. Preview your page, then deploy the stylesheet, font files and license with your site. Check the live page in your browser’s Network panel. The stylesheet and WOFF2 file should load successfully. The browser only needs the WOFF fallback if it cannot use WOFF2.
 
-For BlockText or AlphaRealm Handrawn, use the corresponding folder, family name and weight from the table. Keep each family in its own folder so its stylesheet can find the font files.
+For BlockText, AlphaRealm Handrawn or D'Relmian Mixed, use the corresponding folder, family name and weight from the table. Keep each family in its own folder so its stylesheet can find the font files.
 
 ## Character Coverage & Compatibility
 
@@ -179,11 +199,14 @@ The BlockText and AlphaRealm Handrawn binaries have undergone technical validati
 
 Help Menu Ink Black includes 381 characters, with distinct lowercase letters, accented Latin letters and custom kerning. All three formats passed OpenType Sanitizer.
 
+D'Relmian Mixed includes 256 encoded characters. Enable contextual alternates for natural joins and pen lifts. All four formats passed OpenType Sanitizer.
+
 See the individual typeface documentation for detailed character coverage, design limitations, and compatibility notes.
 
 - [BlockText documentation](font/blocktext/README.md)
 - [AlphaRealm Handrawn documentation](font/alpharealm-handrawn/README.md)
 - [Help Menu Ink documentation](font/help-menu-ink/README.md)
+- [D'Relmian Mixed documentation](font/drelmian-mixed/README.md)
 
 ## Usage
 

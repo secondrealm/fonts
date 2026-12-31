@@ -8,6 +8,8 @@ This collection follows semantic versioning for distribution releases.
 
 ### Added
 
+- D'Relmian Mixed 1.105 with 256 encoded characters, contextual joins, TTF, OTF, WOFF, WOFF2, CSS, a specimen and an offline tester.
+
 - Help Menu Ink Black 0.200, a 381-character display serif with TTF, WOFF, WOFF2, a web stylesheet, specimen and offline type tester.
 
 ## [1.0.0] — 2026-11-30

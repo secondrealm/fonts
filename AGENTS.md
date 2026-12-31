@@ -9,6 +9,7 @@ Inspect the target project’s static asset directory, public URL prefix, stylin
 | [font/blocktext](font/blocktext/) | BlockText | 400 | BlockText-Regular.woff2 |
 | [font/alpharealm-handrawn](font/alpharealm-handrawn/) | AlphaRealm Handrawn | 400 | AlphaRealm-Handrawn-Regular.woff2 and AlphaRealm-Handrawn-Regular.woff |
 | [font/help-menu-ink](font/help-menu-ink/) | Help Menu Ink | 900 | HelpMenuInk-Black.woff2 and HelpMenuInk-Black.woff |
+| [font/drelmian-mixed](font/drelmian-mixed/) | D'Relmian Mixed | 400 | DRelmian-Mixed-Regular.woff2 and DRelmian-Mixed-Regular.woff |
 
 1. Copy the chosen family’s `font.css`, the web files listed above and its `OFL.txt` from [secondrealm/fonts](https://github.com/secondrealm/fonts) into one directory in the target site. Keep the original file names, capitalization, copyright notices and license. Keep each family in its own folder.
 2. Serve those files from the website. Link the stylesheet in the document head or import it through the project’s existing CSS pipeline. Resolve the URLs in `font.css` relative to that stylesheet. Avoid duplicate font declarations and runtime requests to GitHub.
